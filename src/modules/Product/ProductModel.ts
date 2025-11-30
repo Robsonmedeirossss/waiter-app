@@ -1,0 +1,42 @@
+import { model, Schema } from "mongoose";
+
+export const Product = model('Product', new Schema({
+  name: {
+    type: String,
+    required: true,
+  },
+  description: {
+    type: String,
+    required: true,
+  },
+  imagePath: {
+    type: String,
+    required: true
+  },
+  price: {
+    type: Number,
+    required: true,
+  },
+  ingredients: {
+   required: true,
+   type: [{
+    icon: {
+      type: String,
+      default: "🥣"
+    },
+    name: {
+      type: String,
+    }
+   }]
+  },
+  category: {
+    required: true,
+    type: Schema.Types.ObjectId,
+    ref: 'Category'
+  },
+  isDeleted: {
+    type: Boolean,
+    default: false
+  },
+  
+}, { timestamps: true, versionKey: false }));
