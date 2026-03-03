@@ -1,0 +1,67 @@
+{
+  "orders": [
+		{
+			"_id": "692a0fa1d78c3dd005a70cd3",
+			"table": "Mesa 01",
+			"status": "WAITING",
+			"products": [
+				{
+					"product": {
+						"_id": "6929967e6df15d074374f158",
+						"name": "Pizza Calabresa",
+						"imagePath": "uploads/calabresa.png",
+						"price": 45.9,
+						"category": "6929918a3212d0f91cef6345",
+						"isDeleted": false
+					},
+					"quantity": 1,
+					"_id": "692a0fa1d78c3dd005a70cd4"
+				},
+				{
+					"product": {
+						"_id": "6929988b6df15d074374f15d",
+						"name": "Coca-Cola Zero 350ml",
+						"imagePath": "uploads/coca-zero.png",
+						"price": 6.5,
+						"category": "6929919f3212d0f91cef6347",
+						"isDeleted": false
+					},
+					"quantity": 2,
+					"_id": "692a0fa1d78c3dd005a70cd5"
+				}
+			]
+		},
+		{
+			"_id": "692a0fc089613ead53a994d6",
+			"table": "Mesa 01",
+			"status": "WAITING",
+			"products": [
+				{
+					"product": {
+						"_id": "6929967e6df15d074374f158",
+						"name": "Pizza Calabresa",
+						"imagePath": "uploads/calabresa.png",
+						"price": 45.9,
+						"category": "6929918a3212d0f91cef6345",
+						"isDeleted": false
+					},
+					"quantity": 1,
+					"_id": "692a0fc089613ead53a994d7"
+				},
+				{
+					"product": {
+						"_id": "6929988b6df15d074374f15d",
+						"name": "Coca-Cola Zero 350ml",
+						"imagePath": "uploads/coca-zero.png",
+						"price": 6.5,
+						"category": "6929919f3212d0f91cef6347",
+						"isDeleted": false,
+						"createdAt": "2025-11-28T12:41:47.117Z"
+					},
+					"quantity": 2,
+					"_id": "692a0fc089613ead53a994d8"
+				}
+			]
+		}
+	]
+}
